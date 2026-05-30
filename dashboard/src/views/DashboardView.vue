@@ -17,7 +17,7 @@ import { ref, onMounted, onUnmounted } from 'vue';
 import axios from 'axios';
 import KpiCards from '../components/KpiCards.vue';
 import TaskTable from '../components/TaskTable.vue';
-import type { Task } from '../../../src/db/schema';
+import type { Task } from '../types';
 
 const tasks = ref<Task[]>([]);
 const metrics = ref({

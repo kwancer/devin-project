@@ -1,10 +1,11 @@
 # ---------- Stage 1: Build Backend ----------
 FROM node:20-alpine AS backend-builder
+RUN apk add --no-cache python3 make g++ sqlite-dev
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
 COPY . .
-RUN npm run build
+RUN npx tsc
 
 # ---------- Stage 2: Build Frontend ----------
 FROM node:20-alpine AS frontend-builder
@@ -16,6 +17,7 @@ RUN npm run build
 
 # ---------- Stage 3: Runtime ----------
 FROM node:20-alpine
+RUN apk add --no-cache sqlite-libs
 WORKDIR /app
 
 # Copy backend build and deps

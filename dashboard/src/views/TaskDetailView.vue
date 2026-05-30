@@ -81,7 +81,7 @@
 import { ref, onMounted, onUnmounted } from 'vue';
 import axios from 'axios';
 import TaskTimeline from '../components/TaskTimeline.vue';
-import type { Task, AuditLog } from '../../../src/db/schema';
+import type { Task, AuditLog } from '../types';
 
 interface DevinMessageItem {
   source: string;

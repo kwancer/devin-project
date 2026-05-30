@@ -23,7 +23,7 @@
 </template>
 
 <script setup lang="ts">
-import type { AuditLog } from '../../../src/db/schema';
+import type { AuditLog } from '../types';
 
 defineProps<{
   logs: AuditLog[];

@@ -54,7 +54,7 @@
 </template>
 
 <script setup lang="ts">
-import type { Task } from '../../../src/db/schema';
+import type { Task } from '../types';
 
 defineProps<{
   tasks: Task[];
