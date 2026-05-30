@@ -1,6 +1,6 @@
-
 dist
 build
 node_modules
 .env
-			
+data
+dashboard/dist
